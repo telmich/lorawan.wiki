@@ -4,3 +4,7 @@ Welcome to the lorawan wiki!
 
 * http://ttn-ch.herokuapp.com/
 * http://staging.thethingsnetwork.org/gatewaystatus/
+
+* https://de.wikipedia.org/wiki/Raspberry_Pi
+
+* Lat/Long of Digital Chalet Schwanden: 46.992558, 9.072376
